@@ -4,8 +4,8 @@ use std::{
     path::PathBuf,
 };
 
-use chrono::Local;
 use hololive_core::{DisplayMode, Real};
+use jiff::ZonedDateTime;
 
 use crate::levels;
 
@@ -17,7 +17,8 @@ pub(crate) fn save<T: Real>(
 ) -> io::Result<PathBuf> {
     let directory = PathBuf::from("exports");
     fs::create_dir_all(&directory)?;
-    let timestamp = Local::now().format("%Y-%m-%d_%H-%M-%S%.3f");
+    let now = ZonedDateTime::now();
+    let timestamp = now.strftime("%Y-%m-%d_%H-%M-%S%.3f");
     let kind = match display_mode {
         DisplayMode::Phase => "PH",
         DisplayMode::Amplitude => "AMP",

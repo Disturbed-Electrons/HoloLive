@@ -10,9 +10,9 @@ name = "HoloLive"
 path = "src/main.rs"
 
 [dependencies]
-chrono.workspace = true
 clap.workspace = true
 eframe.workspace = true
+jiff.workspace = true
 hololive-core = { path = "../hololive-core" }
 png.workspace = true
 temscript-client = { path = "../temscript-client" }

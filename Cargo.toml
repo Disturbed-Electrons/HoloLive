@@ -16,20 +16,20 @@ rust-version = "1.95"
 
 [workspace.dependencies]
 base64 = "0.23.1"
-chrono = { version = "0.4.45", default-features = false, features = ["clock"] }
-clap = { version = "4.6.9", features = ["derive"] }
-eframe = { version = "0.37.0", default-features = false, features = ["accesskit", "default_fonts", "wgpu"] }
+clap = { version = "4.6.10", features = ["derive"] }
+eframe = { version = "0.38.1", default-features = false, features = ["accesskit", "default_fonts", "wgpu"] }
 flate2 = "1.1.11"
+jiff = "1.1.1"
 num-complex = "0.4.6"
 num-traits = "0.2.19"
 png = "0.18.1"
-rand = "0.10.4"
+rand = "0.10.5"
 rand_distr = "0.6.0"
 rayon = "1.12.0"
 reqwest = { version = "0.13.5", default-features = false, features = ["blocking", "gzip", "json", "query", "rustls"] }
 rustfft = "6.4.1"
-serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.154"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
 thiserror = "2.0.21"
 tiny_http = "0.12.0"
 urlencoding = "2.1.3"
